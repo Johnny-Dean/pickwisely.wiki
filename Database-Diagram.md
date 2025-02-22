@@ -1,7 +1,8 @@
 [Database is diagramed with dbdiagram.io](https://dbdiagram.io/). However, the only way to share this it to upgrade to premium, or share the Database Markup Language (DBML)
 Here is the current DBML the project is using:
 
-`Table users {
+```
+Table users {
   user_id integer [primary key]
   username varchar
   role varchar
@@ -75,4 +76,4 @@ Table character_to_trait {
   character_id integer [ref: > characters.character_id]
   trait_id integer [ref: > traits.trait_id]
 }
-`
+```
