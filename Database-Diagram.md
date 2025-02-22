@@ -10,6 +10,12 @@ Table users {
   email varchar
 }
 
+Table privileges {
+  role varchar [primary key]
+  permissions varchar
+  resource varchar
+}
+
 Table user_states {
   user_id integer [primary key, ref: > users.user_id]
   current_story_id integer [ref: > stories.story_id]
@@ -60,7 +66,6 @@ Table choices {
 }
 
 
-
 Table characters {
   character_id integer [primary key]
   character_name varchar
@@ -76,4 +81,3 @@ Table character_to_trait {
   character_id integer [ref: > characters.character_id]
   trait_id integer [ref: > traits.trait_id]
 }
-```
