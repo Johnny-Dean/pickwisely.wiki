@@ -1,6 +1,6 @@
-[Database is diagramed with dbdiagram.io](https://dbdiagram.io/). However, the only way to share this it to upgrade to premium, or share the Database Markup Language (DBML)
-Here is the current DBML the project is using:
+[The database schema is mocked up using dbdiagram.io.](https://dbdiagram.io/) To share diagrams, you can either upgrade to a premium account (no) or export the Database Markup Language (DBML) code.
 
+Here is the current DBML the project is using:
 ```
 Table users {
   user_id integer [primary key]
