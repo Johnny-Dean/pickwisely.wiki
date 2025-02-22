@@ -1,5 +1,7 @@
 [The database schema is mocked up using dbdiagram.io.](https://dbdiagram.io/) To share diagrams, you can either upgrade to a premium account (no) or export the Database Markup Language (DBML) code.
 
+![pickwisely_db_diagram](https://github.com/user-attachments/assets/dcf359a5-6dd0-4a56-8088-ee2e9a3218cd)
+
 Here is the current DBML the project is using:
 ```
 Table users {
