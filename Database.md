@@ -1,6 +1,6 @@
 [The database schema is mocked up using dbdiagram.io.](https://dbdiagram.io/) To share diagrams, you can either upgrade to a premium account (no) or export the Database Markup Language (DBML) code.
 
-![pickwisely_db_diagram](https://github.com/user-attachments/assets/dcf359a5-6dd0-4a56-8088-ee2e9a3218cd)
+![Untitled (1)](https://github.com/user-attachments/assets/f28b1f2c-066b-4584-b413-ee1ab20e71e9)
 
 Here is the current DBML the project is using:
 ```
@@ -53,20 +53,14 @@ Table story_logs {
 Table story_choice_options {
   story_log_id integer [ref: > story_logs.story_log_id]
   choice_id integer [ref: > choices.choice_id]
-  prompt_asked varchar
   was_picked boolean
   choice_order bool
   // These two columns together form the PK
-  primary key (story_log_id, choice_id)  
-}
-
-Table choices {
-  choice_id integer [primary key]
+  primary key (story_log_id, choice_id) 
   sanity_weight integer
   long_text varchar
-  short_summary varchar
+  short_summary varchar 
 }
-
 
 Table characters {
   character_id integer [primary key]
