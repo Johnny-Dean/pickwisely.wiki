@@ -1,6 +1,7 @@
 [The database schema is mocked up using dbdiagram.io.](https://dbdiagram.io/) To share diagrams, you can either upgrade to a premium account (no) or export the Database Markup Language (DBML) code.
 
-![Untitled (1)](https://github.com/user-attachments/assets/f28b1f2c-066b-4584-b413-ee1ab20e71e9)
+![Untitled (2)](https://github.com/user-attachments/assets/426e34a3-8bab-4cc1-9314-5c2dbad4cd7d)
+
 
 Here is the current DBML the project is using:
 ```
@@ -52,7 +53,7 @@ Table story_logs {
 
 Table story_choice_options {
   story_log_id integer [ref: > story_logs.story_log_id]
-  choice_id integer [ref: > choices.choice_id]
+  choice_id integer 
   was_picked boolean
   choice_order bool
   // These two columns together form the PK
@@ -77,3 +78,4 @@ Table character_to_trait {
   character_id integer [ref: > characters.character_id]
   trait_id integer [ref: > traits.trait_id]
 }
+
